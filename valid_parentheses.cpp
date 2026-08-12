@@ -26,7 +26,7 @@ bool isValid(string s) {
         }
     }
 
-    return st.empty();
+    return st.size()==0;
 }
 
 int main() {
